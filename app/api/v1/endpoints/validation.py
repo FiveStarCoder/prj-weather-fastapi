@@ -101,7 +101,7 @@ class AirQualityPayloadValidator:
             "latitude": None,
             "longitude": None,
     
-            "current": ["pm10","pm2_5"] # allowed parameters in payload
+            "current": ["pm10","pm2_5", "us_aqi", "ozone"] # allowed parameters in payload
                 
                 }
 
